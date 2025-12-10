@@ -1,0 +1,87 @@
+{
+  "patient_profile": {
+    "patient_id": "P0000",
+    "age": 41,
+    "gender": "Female",
+    "race": "White",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease",
+      "Type 2 Diabetes",
+      "Arthritis"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Amlodipine",
+      "Atorvastatin",
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 7.8,
+      "BP_systolic": 120,
+      "BP_diastolic": 107,
+      "cholesterol": 224,
+      "eGFR": 84
+    },
+    "zip_code": "27583",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  "matches": [
+    {
+      "patient_id": "P0000",
+      "trial_id": "NCT04567890",
+      "match_score": 100,
+      "eligibility_status": "eligible",
+      "eligibility_checks": [
+        "\u2713 Age requirement met (41 is within 18-75)",
+        "\u2713 Condition match: type 2 diabetes",
+        "\u2713 HbA1c: 7.8 (within range)",
+        "\u2713 No gender restriction"
+      ],
+      "demographic_flags": {
+        "minority_group": false,
+        "underserved_zipcode": false,
+        "uninsured": true
+      },
+      "explanation": "You appear eligible for this clinical trial because your type 2 diabetes meets the study's criteria, including having an HbA1c level within a certain range. However, we do have some concerns - your high cholesterol levels may not be suitable for this particular trial. Additionally, you have multiple conditions like heart disease and arthritis that require careful consideration. Don't worry, our team will discuss these factors in more detail to determine the best course of action for you. If you're eligible, we'll schedule a follow-up appointment to review the trial details further."
+    },
+    {
+      "patient_id": "P0000",
+      "trial_id": "NCT04789123",
+      "match_score": 30,
+      "eligibility_status": "ineligible",
+      "eligibility_checks": [
+        "\u2713 Age requirement met (41 is within 21-70)",
+        "\u2717 Required condition not found",
+        "\u2717 BP: 120 (outside range)",
+        "\u2713 No gender restriction"
+      ],
+      "demographic_flags": {
+        "minority_group": false,
+        "underserved_zipcode": false,
+        "uninsured": true
+      },
+      "explanation": "\"Based on our review, it seems that you don't appear eligible for this clinical trial at this time. The main reason is that your blood pressure is a bit higher than what the study requires - 120 mmHg is outside of the range they're looking for. Another concern is that we couldn't find any information about arthritis in our records, which is one of the conditions the study is targeting. I want to encourage you to keep an open mind and let us know if your condition changes or if you experience any new symptoms - we'd be happy to reassess your eligibility at a later time.\""
+    },
+    {
+      "patient_id": "P0000",
+      "trial_id": "NCT05123456",
+      "match_score": 30,
+      "eligibility_status": "ineligible",
+      "eligibility_checks": [
+        "\u2713 Age requirement met (41 is within 30-65)",
+        "\u2717 Required condition not found",
+        "\u2717 HbA1c: 7.8 (outside range)",
+        "\u2713 No gender restriction"
+      ],
+      "demographic_flags": {
+        "minority_group": false,
+        "underserved_zipcode": false,
+        "uninsured": true
+      },
+      "explanation": "After reviewing your information, I want to let you know that unfortunately, you don't appear eligible for this clinical trial at this time. The main reason is that your HbA1c level is slightly above the target range of 6.5-7%, which is a requirement for the trial. Additionally, we couldn't find any information on your arthritis condition being active and impacting your daily life.\n\nPlease know that having diabetes and heart disease doesn't mean you're not eligible for other trials in the future. I want to encourage you to reach out to our office so we can discuss other options that might be a better fit for you. We'll work together to find a trial that aligns with your health goals and needs."
+    }
+  ],
+  "total_trials_searched": 3
+}

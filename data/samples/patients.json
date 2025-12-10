@@ -1,0 +1,1232 @@
+[
+  {
+    "patient_id": "P0000",
+    "age": 41,
+    "gender": "Female",
+    "race": "White",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease",
+      "Type 2 Diabetes",
+      "Arthritis"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Amlodipine",
+      "Atorvastatin",
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 7.8,
+      "BP_systolic": 120,
+      "BP_diastolic": 107,
+      "cholesterol": 224,
+      "eGFR": 84
+    },
+    "zip_code": "27583",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0001",
+    "age": 51,
+    "gender": "Female",
+    "race": "White",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "High Cholesterol"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 8.5,
+      "BP_systolic": 132,
+      "BP_diastolic": 63,
+      "cholesterol": 169,
+      "eGFR": 108
+    },
+    "zip_code": "52176",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0002",
+    "age": 48,
+    "gender": "Male",
+    "race": "White",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Asthma"
+    ],
+    "medications": [
+      "Metformin",
+      "Levothyroxine",
+      "Lisinopril"
+    ],
+    "lab_values": {
+      "HbA1c": 9.9,
+      "BP_systolic": 117,
+      "BP_diastolic": 99,
+      "cholesterol": 322,
+      "eGFR": 86
+    },
+    "zip_code": "30054",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0003",
+    "age": 68,
+    "gender": "Male",
+    "race": "White",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Omeprazole",
+      "Lisinopril"
+    ],
+    "lab_values": {
+      "HbA1c": 6.9,
+      "BP_systolic": 135,
+      "BP_diastolic": 62,
+      "cholesterol": 341,
+      "eGFR": 55
+    },
+    "zip_code": "37574",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0004",
+    "age": 78,
+    "gender": "Male",
+    "race": "White",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Asthma",
+      "Heart Disease"
+    ],
+    "medications": [
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 9.5,
+      "BP_systolic": 170,
+      "BP_diastolic": 63,
+      "cholesterol": 180,
+      "eGFR": 64
+    },
+    "zip_code": "96467",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0005",
+    "age": 51,
+    "gender": "Female",
+    "race": "White",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "Arthritis"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 8.1,
+      "BP_systolic": 177,
+      "BP_diastolic": 97,
+      "cholesterol": 320,
+      "eGFR": 30
+    },
+    "zip_code": "77608",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0006",
+    "age": 29,
+    "gender": "Male",
+    "race": "White",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Chronic Kidney Disease",
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Lisinopril",
+      "Metformin",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 8.5,
+      "BP_systolic": 158,
+      "BP_diastolic": 94,
+      "cholesterol": 163,
+      "eGFR": 82
+    },
+    "zip_code": "12708",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0007",
+    "age": 34,
+    "gender": "Female",
+    "race": "White",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Arthritis",
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Lisinopril"
+    ],
+    "lab_values": {
+      "HbA1c": 9.9,
+      "BP_systolic": 171,
+      "BP_diastolic": 61,
+      "cholesterol": 304,
+      "eGFR": 57
+    },
+    "zip_code": "18926",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0008",
+    "age": 36,
+    "gender": "Male",
+    "race": "Black or African American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Hypertension",
+      "Chronic Kidney Disease",
+      "High Cholesterol"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 10.2,
+      "BP_systolic": 130,
+      "BP_diastolic": 99,
+      "cholesterol": 324,
+      "eGFR": 93
+    },
+    "zip_code": "88207",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0009",
+    "age": 19,
+    "gender": "Female",
+    "race": "Black or African American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes",
+      "Heart Disease"
+    ],
+    "medications": [
+      "Lisinopril",
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 8.9,
+      "BP_systolic": 174,
+      "BP_diastolic": 74,
+      "cholesterol": 221,
+      "eGFR": 96
+    },
+    "zip_code": "31785",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0010",
+    "age": 45,
+    "gender": "Female",
+    "race": "Black or African American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "High Cholesterol",
+      "Chronic Kidney Disease",
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 8.7,
+      "BP_systolic": 165,
+      "BP_diastolic": 98,
+      "cholesterol": 185,
+      "eGFR": 64
+    },
+    "zip_code": "74743",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0011",
+    "age": 27,
+    "gender": "Female",
+    "race": "Black or African American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Atorvastatin"
+    ],
+    "lab_values": {
+      "HbA1c": 5.4,
+      "BP_systolic": 161,
+      "BP_diastolic": 74,
+      "cholesterol": 189,
+      "eGFR": 67
+    },
+    "zip_code": "75847",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0012",
+    "age": 52,
+    "gender": "Male",
+    "race": "Black or African American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Asthma",
+      "Arthritis"
+    ],
+    "medications": [
+      "Omeprazole",
+      "Metformin",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 7.5,
+      "BP_systolic": 180,
+      "BP_diastolic": 95,
+      "cholesterol": 301,
+      "eGFR": 69
+    },
+    "zip_code": "80199",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0013",
+    "age": 24,
+    "gender": "Female",
+    "race": "Black or African American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 10.1,
+      "BP_systolic": 132,
+      "BP_diastolic": 73,
+      "cholesterol": 283,
+      "eGFR": 57
+    },
+    "zip_code": "21378",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0014",
+    "age": 53,
+    "gender": "Female",
+    "race": "Black or African American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes",
+      "Chronic Kidney Disease",
+      "Hypertension"
+    ],
+    "medications": [
+      "Lisinopril",
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 8.0,
+      "BP_systolic": 128,
+      "BP_diastolic": 85,
+      "cholesterol": 252,
+      "eGFR": 73
+    },
+    "zip_code": "76932",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0015",
+    "age": 46,
+    "gender": "Male",
+    "race": "Black or African American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Asthma"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Levothyroxine",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 10.0,
+      "BP_systolic": 118,
+      "BP_diastolic": 68,
+      "cholesterol": 332,
+      "eGFR": 113
+    },
+    "zip_code": "91242",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0016",
+    "age": 37,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Hypertension"
+    ],
+    "medications": [
+      "Omeprazole",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 10.4,
+      "BP_systolic": 172,
+      "BP_diastolic": 95,
+      "cholesterol": 279,
+      "eGFR": 31
+    },
+    "zip_code": "58978",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0017",
+    "age": 26,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Hypertension",
+      "Asthma"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Amlodipine",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 5.3,
+      "BP_systolic": 137,
+      "BP_diastolic": 108,
+      "cholesterol": 168,
+      "eGFR": 76
+    },
+    "zip_code": "67008",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0018",
+    "age": 21,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease",
+      "Arthritis"
+    ],
+    "medications": [
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 5.5,
+      "BP_systolic": 115,
+      "BP_diastolic": 69,
+      "cholesterol": 156,
+      "eGFR": 34
+    },
+    "zip_code": "97502",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0019",
+    "age": 60,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Heart Disease"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 6.5,
+      "BP_systolic": 142,
+      "BP_diastolic": 88,
+      "cholesterol": 169,
+      "eGFR": 92
+    },
+    "zip_code": "18102",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0020",
+    "age": 77,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Depression",
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Lisinopril",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 5.2,
+      "BP_systolic": 156,
+      "BP_diastolic": 102,
+      "cholesterol": 181,
+      "eGFR": 89
+    },
+    "zip_code": "93670",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0021",
+    "age": 64,
+    "gender": "Female",
+    "race": "Asian",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Arthritis"
+    ],
+    "medications": [
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 9.2,
+      "BP_systolic": 101,
+      "BP_diastolic": 69,
+      "cholesterol": 269,
+      "eGFR": 43
+    },
+    "zip_code": "93059",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0022",
+    "age": 42,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Asthma",
+      "Heart Disease",
+      "Hypertension"
+    ],
+    "medications": [
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 10.0,
+      "BP_systolic": 180,
+      "BP_diastolic": 70,
+      "cholesterol": 202,
+      "eGFR": 76
+    },
+    "zip_code": "49053",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0023",
+    "age": 79,
+    "gender": "Male",
+    "race": "Asian",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "High Cholesterol",
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Amlodipine",
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 9.8,
+      "BP_systolic": 117,
+      "BP_diastolic": 63,
+      "cholesterol": 254,
+      "eGFR": 98
+    },
+    "zip_code": "46134",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0024",
+    "age": 23,
+    "gender": "Male",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [
+      "Lisinopril",
+      "Atorvastatin",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 9.7,
+      "BP_systolic": 145,
+      "BP_diastolic": 68,
+      "cholesterol": 279,
+      "eGFR": 101
+    },
+    "zip_code": "60350",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0025",
+    "age": 59,
+    "gender": "Male",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes",
+      "Heart Disease"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Metformin",
+      "Lisinopril",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 10.3,
+      "BP_systolic": 127,
+      "BP_diastolic": 92,
+      "cholesterol": 162,
+      "eGFR": 76
+    },
+    "zip_code": "67970",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0026",
+    "age": 22,
+    "gender": "Female",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Amlodipine",
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 6.9,
+      "BP_systolic": 175,
+      "BP_diastolic": 63,
+      "cholesterol": 215,
+      "eGFR": 96
+    },
+    "zip_code": "31302",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0027",
+    "age": 42,
+    "gender": "Female",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "High Cholesterol",
+      "Heart Disease"
+    ],
+    "medications": [
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 5.9,
+      "BP_systolic": 109,
+      "BP_diastolic": 73,
+      "cholesterol": 230,
+      "eGFR": 114
+    },
+    "zip_code": "31187",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0028",
+    "age": 59,
+    "gender": "Male",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease",
+      "Arthritis"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 8.9,
+      "BP_systolic": 152,
+      "BP_diastolic": 99,
+      "cholesterol": 186,
+      "eGFR": 44
+    },
+    "zip_code": "96135",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0029",
+    "age": 34,
+    "gender": "Female",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "Asthma",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [
+      "Metformin",
+      "Atorvastatin",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 7.2,
+      "BP_systolic": 173,
+      "BP_diastolic": 98,
+      "cholesterol": 246,
+      "eGFR": 73
+    },
+    "zip_code": "68021",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0030",
+    "age": 34,
+    "gender": "Male",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Chronic Kidney Disease",
+      "High Cholesterol",
+      "Asthma"
+    ],
+    "medications": [
+      "Metformin",
+      "Lisinopril"
+    ],
+    "lab_values": {
+      "HbA1c": 5.8,
+      "BP_systolic": 117,
+      "BP_diastolic": 99,
+      "cholesterol": 305,
+      "eGFR": 74
+    },
+    "zip_code": "20098",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0031",
+    "age": 42,
+    "gender": "Female",
+    "race": "Hispanic or Latino",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Asthma",
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Amlodipine"
+    ],
+    "lab_values": {
+      "HbA1c": 9.1,
+      "BP_systolic": 134,
+      "BP_diastolic": 79,
+      "cholesterol": 322,
+      "eGFR": 105
+    },
+    "zip_code": "23941",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0032",
+    "age": 58,
+    "gender": "Male",
+    "race": "Native American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Asthma"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 9.9,
+      "BP_systolic": 172,
+      "BP_diastolic": 77,
+      "cholesterol": 219,
+      "eGFR": 43
+    },
+    "zip_code": "41028",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0033",
+    "age": 29,
+    "gender": "Male",
+    "race": "Native American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes",
+      "Arthritis"
+    ],
+    "medications": [
+      "Omeprazole",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 9.9,
+      "BP_systolic": 132,
+      "BP_diastolic": 91,
+      "cholesterol": 336,
+      "eGFR": 58
+    },
+    "zip_code": "84025",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0034",
+    "age": 79,
+    "gender": "Male",
+    "race": "Native American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Heart Disease",
+      "Type 2 Diabetes",
+      "Hypertension"
+    ],
+    "medications": [
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 6.5,
+      "BP_systolic": 157,
+      "BP_diastolic": 64,
+      "cholesterol": 241,
+      "eGFR": 42
+    },
+    "zip_code": "27461",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0035",
+    "age": 50,
+    "gender": "Female",
+    "race": "Native American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "Asthma",
+      "Chronic Kidney Disease"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 8.4,
+      "BP_systolic": 179,
+      "BP_diastolic": 103,
+      "cholesterol": 286,
+      "eGFR": 54
+    },
+    "zip_code": "23672",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0036",
+    "age": 19,
+    "gender": "Male",
+    "race": "Native American",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Arthritis"
+    ],
+    "medications": [
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 8.6,
+      "BP_systolic": 124,
+      "BP_diastolic": 100,
+      "cholesterol": 282,
+      "eGFR": 100
+    },
+    "zip_code": "57097",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0037",
+    "age": 33,
+    "gender": "Female",
+    "race": "Native American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "Hypertension",
+      "Asthma"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 7.4,
+      "BP_systolic": 113,
+      "BP_diastolic": 96,
+      "cholesterol": 288,
+      "eGFR": 116
+    },
+    "zip_code": "38923",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0038",
+    "age": 66,
+    "gender": "Male",
+    "race": "Native American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Metformin",
+      "Lisinopril"
+    ],
+    "lab_values": {
+      "HbA1c": 10.0,
+      "BP_systolic": 167,
+      "BP_diastolic": 90,
+      "cholesterol": 337,
+      "eGFR": 34
+    },
+    "zip_code": "92429",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0039",
+    "age": 48,
+    "gender": "Male",
+    "race": "Native American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "High Cholesterol",
+      "Arthritis"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 7.1,
+      "BP_systolic": 159,
+      "BP_diastolic": 84,
+      "cholesterol": 178,
+      "eGFR": 65
+    },
+    "zip_code": "81498",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0040",
+    "age": 18,
+    "gender": "Male",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Omeprazole",
+      "Atorvastatin"
+    ],
+    "lab_values": {
+      "HbA1c": 6.9,
+      "BP_systolic": 120,
+      "BP_diastolic": 67,
+      "cholesterol": 157,
+      "eGFR": 65
+    },
+    "zip_code": "11837",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0041",
+    "age": 29,
+    "gender": "Male",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease",
+      "Chronic Kidney Disease",
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 10.3,
+      "BP_systolic": 123,
+      "BP_diastolic": 103,
+      "cholesterol": 179,
+      "eGFR": 56
+    },
+    "zip_code": "70931",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0042",
+    "age": 52,
+    "gender": "Female",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Asthma"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Lisinopril",
+      "Metformin",
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 8.1,
+      "BP_systolic": 143,
+      "BP_diastolic": 83,
+      "cholesterol": 248,
+      "eGFR": 49
+    },
+    "zip_code": "48272",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0043",
+    "age": 25,
+    "gender": "Male",
+    "race": "Pacific Islander",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Omeprazole"
+    ],
+    "lab_values": {
+      "HbA1c": 6.0,
+      "BP_systolic": 140,
+      "BP_diastolic": 70,
+      "cholesterol": 313,
+      "eGFR": 106
+    },
+    "zip_code": "63246",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0044",
+    "age": 53,
+    "gender": "Female",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Heart Disease"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 8.2,
+      "BP_systolic": 130,
+      "BP_diastolic": 95,
+      "cholesterol": 298,
+      "eGFR": 79
+    },
+    "zip_code": "35699",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0045",
+    "age": 57,
+    "gender": "Female",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Lisinopril"
+    ],
+    "lab_values": {
+      "HbA1c": 5.6,
+      "BP_systolic": 173,
+      "BP_diastolic": 107,
+      "cholesterol": 194,
+      "eGFR": 41
+    },
+    "zip_code": "68358",
+    "insurance_status": "insured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0046",
+    "age": 45,
+    "gender": "Male",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Depression",
+      "Type 2 Diabetes"
+    ],
+    "medications": [],
+    "lab_values": {
+      "HbA1c": 5.3,
+      "BP_systolic": 108,
+      "BP_diastolic": 106,
+      "cholesterol": 188,
+      "eGFR": 89
+    },
+    "zip_code": "87587",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0047",
+    "age": 32,
+    "gender": "Female",
+    "race": "Pacific Islander",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes",
+      "High Cholesterol"
+    ],
+    "medications": [
+      "Levothyroxine",
+      "Omeprazole",
+      "Atorvastatin"
+    ],
+    "lab_values": {
+      "HbA1c": 9.1,
+      "BP_systolic": 148,
+      "BP_diastolic": 95,
+      "cholesterol": 341,
+      "eGFR": 53
+    },
+    "zip_code": "58092",
+    "insurance_status": "uninsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0048",
+    "age": 60,
+    "gender": "Female",
+    "race": "Native American",
+    "ethnicity": "Hispanic or Latino",
+    "conditions": [
+      "High Cholesterol",
+      "Depression"
+    ],
+    "medications": [
+      "Atorvastatin",
+      "Levothyroxine"
+    ],
+    "lab_values": {
+      "HbA1c": 8.6,
+      "BP_systolic": 178,
+      "BP_diastolic": 78,
+      "cholesterol": 301,
+      "eGFR": 90
+    },
+    "zip_code": "72698",
+    "insurance_status": "underinsured",
+    "language": "English"
+  },
+  {
+    "patient_id": "P0049",
+    "age": 43,
+    "gender": "Female",
+    "race": "Pacific Islander",
+    "ethnicity": "Not Hispanic or Latino",
+    "conditions": [
+      "Type 2 Diabetes",
+      "Depression"
+    ],
+    "medications": [
+      "Metformin"
+    ],
+    "lab_values": {
+      "HbA1c": 6.9,
+      "BP_systolic": 103,
+      "BP_diastolic": 82,
+      "cholesterol": 255,
+      "eGFR": 63
+    },
+    "zip_code": "81255",
+    "insurance_status": "uninsured",
+    "language": "English"
+  }
+]
